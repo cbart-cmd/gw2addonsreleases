@@ -8,6 +8,7 @@ The addon manager checks each addon's direct download URL by requesting the same
 - `fight_analysis_danger.dll` and `fight_analysis_danger.dll.md5`
 - `gw2_builds.dll` and `gw2_builds.dll.md5`
 - `gw2_luker.dll` and `gw2_lurker.dll.md5`
+- `dps_metric.dll` and `dps_metric.dll.md5`
 
 They use  Direct update provider and point to their own
 DLL. The MD5 sidecars are used by the addon manager to detect
