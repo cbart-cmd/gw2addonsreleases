@@ -47,5 +47,6 @@ Based or inspired by
 - https://www.deltaconnected.com/arcdps/x64/
 - https://github.com/Krappa322/arcdps_healing_stats
 - https://github.com/knoxfighter/GW2-ArcDPS-Boon-Table
+
 Those guys are real monsters, the IA has done 95% of this addon, and those guys are just incredible programmers.
 
