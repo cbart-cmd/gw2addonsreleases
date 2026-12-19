@@ -43,7 +43,7 @@ Source code not released because, as ArcDPS, it reads memory and it could be eas
 If arcpds is loaded, it disables itself in the memory reading because I've found issues as arcpds addon sometimes seems to place needles in the same memory places.
 Based or inspired by
 - https://github.com/gw2bgdm/gw2bgdm
-- https://github.com/ibhagwan/gw2bgdm-os
+- https://github.com/ibhagwan/gw2bgdm-osx
 - https://www.deltaconnected.com/arcdps/x64/
 - https://github.com/Krappa322/arcdps_healing_stats
 - https://github.com/knoxfighter/GW2-ArcDPS-Boon-Table
