@@ -37,7 +37,7 @@ Follow enemy guilds, so you know when they claim an objective.
 
 ## DPS metrics
 
-If you use it with ArcDPS without Nexus, rename to arcdps_dps_metric.dll!!!
+If you use it with ArcDPS without Nexus, rename addon to arcdps_dps_metric.dll and leave it at the game folder.
 
 An addon that is an alternative to ArcDPS. It can works in standalone mode (copy the DLL as d3d11.dll in the game folder), or nexus addon in the addons folder of the Game with the name dps_metric.dll. 
 Three visual modes: normal, arcade, waifu.
