@@ -14,7 +14,7 @@ They use  Direct update provider and point to their own
 DLL. The MD5 sidecars are used by the addon manager to detect
 a changed DLL. Do not publish source code or PDB files here.
 
-Find latest dlls at [releases](https://github.com/cbart-cmd/gw2addonsreleases/releases)
+Find latest dlls at [releases](https://github.com/cbart-cmd/gw2addonsreleases/releases).
 
 MADE WITH AI (Astra, Deepseek, Sonet, Claude chat, Gemini chat).
 
@@ -37,10 +37,10 @@ Follow enemy guilds, so you know when they claim an objective.
 
 ## DPS metrics
 
-An addon that is an alternative to ArcDPS. It can works in standalone mode (copy the DLL as d3d11.dll in the game folder), or nexus addon in the addons folder of the Game with the name dps_metric.dll (with or without ArcDPS). 
-Three visual modes: normal, arcade, waifu.
-Source code not released because, as ArcDPS, it reads memory and it could be easily modified to write in memory or give advantage to the player using some queues. 
-If arcpds is loaded, it disables itself in the memory reading because I've found issues as arcpds addon sometimes seems to place needles in the same memory places.
+An addon that is an alternative to ArcDPS. It can work in standalone mode (copy the DLL as d3d11.dll in the game folder), or as Nexus addon in the addons folder of the Game with the name dps_metric.dll (with or without ArcDPS). 
+Some visual modes: normal, arcade, waifu, racing cars, video games.
+Source code not released because, as ArcDPS, it reads memory and it could be easily modified to write in memory or give advantage to the player. 
+If Arcdps is loaded, it disables itself in the memory reading because I've found issues as arcpds addon sometimes seems to place needles in the same memory places. I'm not an expert as this is mostly done with AI, and though I've tried to make them both read memory at same time I have not found another place for my reader.
 Inspired by:
 - https://github.com/gw2bgdm/gw2bgdm
 - https://github.com/ibhagwan/gw2bgdm-osx
